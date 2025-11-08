@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <body>
+
+        <h2> JS String Methods </h2>
+
+        <p>Search a string for "doing", display the position of the match and replace the word "how are" with "how are you" and display the result.</p>
+
+        <p id="Search result"></p>
+        <p id="Replace result"></p>
+        <p id="String result"></p>
+
+        <script>
+            var str = "Hello, how are doing today?";
+            var Search_position = str.search("doing");
+            var txt = str.replace("how are", "how are you");
+            var x = 70;
+            var y = 90;
+            document.getElementById("Search result").innerHTML = Search_position;
+            document.getElementById("Replace result").innerHTML = txt;
+            document.getElementById("String result").innerHTML = String(x) + String(y);
+        </script>
+    </body>
+</html>
+
+
+<html>
+
+<body>
+
+    <h2> JS Error Handling </h2>
+
+    <p>This example demonstrates how to use <b>catch</b> to diplay an error.</p>
+
+    <p id="error_message"></p>
+
+    <script>
+        try {
+            addalert("Welcome Guest!");
+        }
+        catch (err) {
+            document.getElementById("error_message").innerHTML = err.message;
+        }
+    </script>
+</body>
+
+</html>
+
+
+
+<html>
+
+<body>
+    <h2> JS Arrow Function </h2>
+    <p> This example shows an arrow function With a parameter. </p>
+    <p id="result"></p>
+    <script>
+
+        add = (a, b) => a + b;
+        document.getElementById("result").innerHTML = add(4, 6);
+    </script>
+</body>
+
+</html>
